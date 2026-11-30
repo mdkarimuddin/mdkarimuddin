@@ -1,6 +1,6 @@
 # Md Karim Uddin, PhD
 
-I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardrails, and public demos — and I bring deep experience building ML systems on large biological datasets (DNA language models, metagenomics, multi-omics on HPC).
+I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardrails, and public demos. Underneath that sits deep experience building ML systems on large biological datasets: DNA language models, metagenomics, and multi-omics on HPC.
 
 **PhD, University of Helsinki** (Faculty of Veterinary Medicine; dissertation: computational early-life gut microbiota) · **MEng Big Data Analytics** (Arcada) · Postdoctoral researcher, Vatanen Lab · Helsinki, Finland  
 [LinkedIn](https://www.linkedin.com/in/md-karim-uddin-phd-aa87649a/) · [Email](mailto:karim.vetmed@gmail.com) · [Live RAG demo](https://eu-regulation-rag.onrender.com)
@@ -9,25 +9,25 @@ I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardra
 
 ## Featured work
 
-### LLM apps, RAG, and evaluation *(personal demos — live where linked)*
-- **[eu-regulation-rag](https://github.com/mdkarimuddin/eu-regulation-rag)** — Cited Q&A over the EU AI Act and GDPR. [Live](https://eu-regulation-rag.onrender.com). Weekly CI smoke-eval hits the public `/ask` URL via [llm-eval-harness](https://github.com/mdkarimuddin/llm-eval-harness) (retrieval + answer gates).
-- **[loan-agreement-rag](https://github.com/mdkarimuddin/loan-agreement-rag)** — Underwriter-assist demo on open synthetic loan docs: RAG with citations, then propose → human confirm → audit (never auto-approve). [Live](https://loan-agreement-rag.onrender.com). Not a lending product.
-- **[llm-eval-harness](https://github.com/mdkarimuddin/llm-eval-harness)** — Score LLM/RAG answers in CI: means, bootstrap CIs, failing thresholds.
-- **[mcp-analytics-agent](https://github.com/mdkarimuddin/mcp-analytics-agent)** — MCP tool-using agent on a synthetic multi-table DB: read-only SQL guardrails, PII column blocking, propose-then-human-approve changes, harness smoke in CI.
-- **[llm-serving-bench-csc](https://github.com/mdkarimuddin/llm-serving-bench-csc)** — Serving benchmark harness for CSC Roihu (vLLM vs Hugging Face generate; GH200 Slurm scripts). GPU result tables after cluster runs.
+### LLM apps, RAG, and evaluation (personal demos; live where linked)
+- **[eu-regulation-rag](https://github.com/mdkarimuddin/eu-regulation-rag)** - Cited Q&A over the EU AI Act and GDPR. [Live](https://eu-regulation-rag.onrender.com). Weekly CI smoke-eval hits the public `/ask` URL via [llm-eval-harness](https://github.com/mdkarimuddin/llm-eval-harness) (retrieval + answer gates).
+- **[loan-agreement-rag](https://github.com/mdkarimuddin/loan-agreement-rag)** - Underwriter-assist demo on open synthetic loan docs: RAG with citations, then propose, human confirm, and audit (never auto-approve). [Live](https://loan-agreement-rag.onrender.com). Not a lending product.
+- **[llm-eval-harness](https://github.com/mdkarimuddin/llm-eval-harness)** - Score LLM/RAG answers in CI: means, bootstrap CIs, failing thresholds.
+- **[mcp-analytics-agent](https://github.com/mdkarimuddin/mcp-analytics-agent)** - MCP tool-using agent on a synthetic multi-table DB: read-only SQL guardrails, PII column blocking, propose-then-human-approve changes, harness smoke in CI.
+- **[llm-serving-bench-csc](https://github.com/mdkarimuddin/llm-serving-bench-csc)** - Serving benchmark harness for CSC Roihu (vLLM vs Hugging Face generate; GH200 Slurm scripts). GPU result tables after cluster runs.
 
 ### Microbial sequence classification
-- **[triMGE-cpu](https://github.com/mdkarimuddin/triMGE-cpu)** — 5-mer SVM for phage, phage-plasmid, and plasmid sequences. The shipped model scores **91.9%** on 638 test sequences; a model fit on the training split only scores **91.4%** on the same sequences (leakage check). [Try the demo](https://trimge-cpu-wxkbzdebrh3nejpcjdhjum.streamlit.app/).
-- **[hyenadna-phage-classification](https://github.com/mdkarimuddin/hyenadna-phage-classification)** — Full-length classification experiments with HyenaDNA on HPC.
-- **[megadna-phage-classification](https://github.com/mdkarimuddin/megadna-phage-classification)** — Phage / plasmid / phage-plasmid experiments with a pre-trained megaDNA model (~97.73% AUC in project docs).
+- **[triMGE-cpu](https://github.com/mdkarimuddin/triMGE-cpu)** - 5-mer SVM for phage, phage-plasmid, and plasmid sequences. The shipped model scores **91.9%** on 638 test sequences; a model fit on the training split only scores **91.4%** on the same sequences (leakage check). [Try the demo](https://trimge-cpu-wxkbzdebrh3nejpcjdhjum.streamlit.app/).
+- **[hyenadna-phage-classification](https://github.com/mdkarimuddin/hyenadna-phage-classification)** - Full-length classification experiments with HyenaDNA on HPC.
+- **[megadna-phage-classification](https://github.com/mdkarimuddin/megadna-phage-classification)** - Phage / plasmid / phage-plasmid classification with a pre-trained megaDNA model on CSC HPC (25,000+ sequences; metrics and splits in the repo).
 
 ### Hybrid modelling and ML on HPC
-- **[hybrid-modeling-bioprocess](https://github.com/mdkarimuddin/hybrid-modeling-bioprocess)** · **[real-data-hybrid-modeling](https://github.com/mdkarimuddin/real-data-hybrid-modeling)** — Mechanistic ODEs + LSTM (reported R² ≈ 0.99 on experimental data in project docs).
-- **[hybrid-mlops-pipeline](https://github.com/mdkarimuddin/hybrid-mlops-pipeline)** — Train on HPC, track experiments, lean serving path.
-- **[distributed-ml-training](https://github.com/mdkarimuddin/distributed-ml-training)** — Multi-GPU PyTorch patterns for cluster environments.
+- **[hybrid-modeling-bioprocess](https://github.com/mdkarimuddin/hybrid-modeling-bioprocess)** · **[real-data-hybrid-modeling](https://github.com/mdkarimuddin/real-data-hybrid-modeling)** - Mechanistic ODEs plus LSTM residual learning for bioprocess time series (personal study projects).
+- **[hybrid-mlops-pipeline](https://github.com/mdkarimuddin/hybrid-mlops-pipeline)** - Train on HPC, track experiments, lean serving path.
+- **[distributed-ml-training](https://github.com/mdkarimuddin/distributed-ml-training)** - Multi-GPU PyTorch patterns for cluster environments.
 
-### Wearable / health time series *(demos — cite when the role is sensor/healthtech)*
-- **[oura_readiness_prediction](https://github.com/mdkarimuddin/oura_readiness_prediction)** — LSTM + attention (reported R² ≈ 0.87).
+### Wearable / health time series
+- **[oura_readiness_prediction](https://github.com/mdkarimuddin/oura_readiness_prediction)** - LSTM and attention readiness forecasting (personal demo; metrics in the repo).
 - **[human_vital_signs](https://github.com/mdkarimuddin/human_vital_signs)** · **[multimodal-sleep-forecasting](https://github.com/mdkarimuddin/multimodal-sleep-forecasting)** · **[fitbit_sleep_analysis](https://github.com/mdkarimuddin/fitbit_sleep_analysis)**
 
 ---

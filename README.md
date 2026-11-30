@@ -1,9 +1,9 @@
 # Md Karim Uddin, PhD
 
-I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardrails, and public demos. Underneath that sits deep experience building ML systems on large biological datasets: DNA language models, metagenomics, and multi-omics on HPC.
+I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardrails, and public demos. Parallel track: DNA language models, metagenomics, and multi-omics ML on HPC (40,000+ genomes in current work).
 
-**PhD, University of Helsinki** (Faculty of Veterinary Medicine; dissertation: computational early-life gut microbiota) · **MEng Big Data Analytics** (Arcada) · Postdoctoral researcher, Vatanen Lab · Helsinki, Finland  
-[LinkedIn](https://www.linkedin.com/in/md-karim-uddin-phd-aa87649a/) · [Email](mailto:karim.vetmed@gmail.com) · [Live RAG demo](https://eu-regulation-rag.onrender.com)
+**PhD, University of Helsinki** · **MEng Big Data Analytics** (Arcada) · Postdoctoral researcher, Vatanen Lab · Helsinki, Finland  
+[LinkedIn](https://www.linkedin.com/in/md-karim-uddin-phd-aa87649a/) · [Email](mailto:karim.vetmed@gmail.com) · [Live: EU regulation RAG](https://eu-regulation-rag.onrender.com) · [Live: loan underwriter-assist](https://loan-agreement-rag.onrender.com)
 
 ---
 

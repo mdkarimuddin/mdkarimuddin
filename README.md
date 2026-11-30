@@ -54,5 +54,3 @@ Bioinformatics context: metagenomics, HGT / mobile-element analyses, large genom
 - 6 peer-reviewed publications · about 183 citations · PhD Thesis Award (Suomen Sianjalostussäätiö, 2024)
 
 Finnish citizen · Finnish B1 · Based in Helsinki
-
-Open to data science, machine learning and AI engineering roles in Finland in English, and to the rest of the EU and Switzerland.

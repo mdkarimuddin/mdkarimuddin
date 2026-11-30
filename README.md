@@ -48,9 +48,11 @@ Bioinformatics context: metagenomics, HGT / mobile-element analyses, large genom
 
 ## Background (short)
 
-- Postdoctoral Researcher, University of Helsinki (Apr 2024 – present)
-- Doctoral Researcher, University of Helsinki (Jan 2020 – Feb 2024)
+- Postdoctoral Researcher, University of Helsinki (Apr 2024 - present)
+- Doctoral Researcher, University of Helsinki (Jan 2020 - Feb 2024)
 - Earlier research roles at icddr,b and ECTAD-FAO (field epidemiology and data)
 - 6 peer-reviewed publications · about 183 citations · PhD Thesis Award (Suomen Sianjalostussäätiö, 2024)
 
 Finnish citizen · Finnish B1 · Based in Helsinki
+
+Open to data science, machine learning and AI engineering roles in Finland in English, and to the rest of the EU and Switzerland.

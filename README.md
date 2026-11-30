@@ -3,8 +3,6 @@
 I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardrails, and public demos — and I bring deep experience building ML systems on large biological datasets (DNA language models, metagenomics, multi-omics on HPC).
 
 **PhD, University of Helsinki** (Faculty of Veterinary Medicine; dissertation: computational early-life gut microbiota) · **MEng Big Data Analytics** (Arcada) · Postdoctoral researcher, Vatanen Lab · Helsinki, Finland  
-Open to data science, machine learning, and AI-engineer roles in Finland (English-language). Also open to the rest of the EU and Switzerland.
-
 [LinkedIn](https://www.linkedin.com/in/md-karim-uddin-phd-aa87649a/) · [Email](mailto:karim.vetmed@gmail.com) · [Live RAG demo](https://eu-regulation-rag.onrender.com)
 
 ---
@@ -55,12 +53,4 @@ Bioinformatics context: metagenomics, HGT / mobile-element analyses, large genom
 - Earlier research roles at icddr,b and ECTAD-FAO (field epidemiology and data)
 - 6 peer-reviewed publications · about 183 citations · PhD Thesis Award (Suomen Sianjalostussäätiö, 2024)
 
-Finnish citizen · Finnish B1 · Based in Helsinki · Open to relocate within the EU and Switzerland
-
----
-
-## Looking for
-
-Data scientist / ML / AI engineer roles in Finland (English-language product and health-tech), plus computational biology / scientific-data bridge roles. Also open to EU / Switzerland / Norway.
-
-If that matches a role on your team, reach out via LinkedIn or email.
+Finnish citizen · Finnish B1 · Based in Helsinki

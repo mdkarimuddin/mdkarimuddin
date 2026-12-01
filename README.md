@@ -1,6 +1,8 @@
 # Md Karim Uddin, PhD
 
-I ship LLM and RAG applications with evaluation in CI, human-in-the-loop guardrails, and public demos. Parallel track: DNA language models, metagenomics, and multi-omics ML on HPC (40,000+ genomes in current work).
+Computational scientist at the intersection of bioinformatics, machine learning and scientific computing. I also ship applied AI: RAG with evaluation in CI, human-in-the-loop guardrails, and public demos.
+
+**Current focus:** Python · PyTorch · HPC · ML engineering · RAG · LLM evaluation · agentic AI
 
 **PhD, University of Helsinki** · **MEng Big Data Analytics** (Arcada) · Postdoctoral researcher, Vatanen Lab · Helsinki, Finland  
 [LinkedIn](https://www.linkedin.com/in/md-karim-uddin-phd-aa87649a/) · [Email](mailto:karim.vetmed@gmail.com) · [Live: EU regulation RAG](https://eu-regulation-rag.onrender.com) · [Live: loan underwriter-assist](https://loan-agreement-rag.onrender.com)
@@ -48,8 +50,8 @@ Bioinformatics context: metagenomics, HGT / mobile-element analyses, large genom
 
 ## Background (short)
 
-- Postdoctoral Researcher, University of Helsinki (Apr 2024 - present)
-- Doctoral Researcher, University of Helsinki (Jan 2020 - Feb 2024)
+- Postdoctoral Researcher, University of Helsinki, Vatanen Lab (Apr 2024 - present)
+- Doctoral Researcher, Faculty of Veterinary Medicine, University of Helsinki (Jan 2020 - Feb 2024); PhD on computational early-life gut microbiota
 - Earlier research roles at icddr,b and ECTAD-FAO (field epidemiology and data)
 - 6 peer-reviewed publications · about 183 citations · PhD Thesis Award (Suomen Sianjalostussäätiö, 2024)
 

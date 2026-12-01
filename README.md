@@ -42,7 +42,7 @@ Horizontal gene transfer across **15** infant gut microbiome studies (**40,000+*
 
 ## Stack
 
-Python · FastAPI · RAG / hybrid retrieval · llm-eval-harness · Anthropic API · MCP · Docker / Apptainer · GitHub Actions CI · Render deploy · vLLM (bench harness) · PyTorch · scikit-learn · SQL · MLflow · Slurm on CSC **Roihu** (current) and Puhti · Microsoft Azure for AI and Machine Learning (Coursera, Jul 2025) · AWS (familiar)
+Python · FastAPI · RAG / hybrid retrieval · llm-eval-harness · Anthropic API · MCP · Docker / Apptainer · GitHub Actions CI · Render deploy · vLLM (bench harness) · PyTorch · scikit-learn · SQL · MLflow · Slurm on CSC **Roihu** (current) and Puhti
 
 Bioinformatics context: metagenomics, HGT / mobile-element analyses, large genome-scale datasets, FAIR practices.
 
